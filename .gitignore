@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Env
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Archive
+*.tar.gz
